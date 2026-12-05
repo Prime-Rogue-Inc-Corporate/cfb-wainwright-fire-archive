@@ -4240,6 +4240,90 @@
     "version": "2.0NRT",
     "first_seen_file": "data/firms/raw/VIIRS_NOAA21_NRT/2026-11-30_5d__fetched_20261204T205003Z.csv"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.13347,
+     52.51041
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-05T09:45:00Z",
+    "acq_datetime_mdt": "2026-12-05 03:45 MDT",
+    "source": "VIIRS_NOAA21_NRT",
+    "satellite": "N21",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "1.15",
+    "daynight": "N",
+    "acq_date": "2026-12-05",
+    "acq_time": "945",
+    "bright_ti4": "317.81",
+    "bright_ti5": "268.91",
+    "scan": "0.4",
+    "track": "0.37",
+    "version": "2.0NRT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA21_NRT/2026-12-05_1d__fetched_20261205T115606Z.csv"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.13187,
+     52.51368
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-05T09:45:00Z",
+    "acq_datetime_mdt": "2026-12-05 03:45 MDT",
+    "source": "VIIRS_NOAA21_NRT",
+    "satellite": "N21",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "1.15",
+    "daynight": "N",
+    "acq_date": "2026-12-05",
+    "acq_time": "945",
+    "bright_ti4": "295.51",
+    "bright_ti5": "267.56",
+    "scan": "0.4",
+    "track": "0.37",
+    "version": "2.0NRT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA21_NRT/2026-12-05_1d__fetched_20261205T115606Z.csv"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.1337,
+     52.51097
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-05T10:42:00Z",
+    "acq_datetime_mdt": "2026-12-05 04:42 MDT",
+    "source": "VIIRS_NOAA20_NRT",
+    "satellite": "N20",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "0.98",
+    "daynight": "N",
+    "acq_date": "2026-12-05",
+    "acq_time": "1042",
+    "bright_ti4": "299.12",
+    "bright_ti5": "267.38",
+    "scan": "0.3",
+    "track": "0.6",
+    "version": "2.1URT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA20_NRT/2026-12-05_1d__fetched_20261205T115606Z.csv"
+   }
   }
  ]
 }
