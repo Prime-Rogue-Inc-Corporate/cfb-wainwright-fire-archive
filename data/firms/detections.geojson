@@ -4489,6 +4489,62 @@
     "version": "2.0NRT",
     "first_seen_file": "data/firms/raw/VIIRS_NOAA21_NRT/2026-12-05_5d__fetched_20261209T054322Z.csv"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.42157,
+     52.89654
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-09T19:16:00Z",
+    "acq_datetime_mdt": "2026-12-09 13:16 MDT",
+    "source": "VIIRS_NOAA20_NRT",
+    "satellite": "N20",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "6.82",
+    "daynight": "D",
+    "acq_date": "2026-12-09",
+    "acq_time": "1916",
+    "bright_ti4": "336.03",
+    "bright_ti5": "274.82",
+    "scan": "0.6",
+    "track": "0.5",
+    "version": "2.1URT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA20_NRT/2026-12-05_5d__fetched_20261209T205601Z.csv"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.4167,
+     52.90078
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-09T19:59:00Z",
+    "acq_datetime_mdt": "2026-12-09 13:59 MDT",
+    "source": "VIIRS_NOAA21_NRT",
+    "satellite": "N21",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "7.31",
+    "daynight": "D",
+    "acq_date": "2026-12-09",
+    "acq_time": "1959",
+    "bright_ti4": "326.44",
+    "bright_ti5": "276.49",
+    "scan": "0.4",
+    "track": "0.4",
+    "version": "2.0URT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA21_NRT/2026-12-05_5d__fetched_20261209T205601Z.csv"
+   }
   }
  ]
 }
