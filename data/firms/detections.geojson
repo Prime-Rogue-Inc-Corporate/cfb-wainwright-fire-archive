@@ -4629,6 +4629,81 @@
     "version": "2.0NRT",
     "first_seen_file": "data/firms/raw/VIIRS_NOAA20_NRT/2026-12-05_5d__fetched_20261210T093514Z.csv"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.217851,
+     52.636207
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-13T18:10:00Z",
+    "acq_datetime_mdt": "2026-12-13 12:10 MDT",
+    "source": "LANDSAT_NRT",
+    "satellite": "L8",
+    "confidence": "M",
+    "daynight": "D",
+    "acq_date": "2026-12-13",
+    "acq_time": "1810",
+    "path": "039",
+    "row": "023",
+    "scan": "291",
+    "track": "5737",
+    "first_seen_file": "data/firms/raw/LANDSAT_NRT/2026-12-10_4d__fetched_20261213T213217Z.csv"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.217856,
+     52.635938
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-13T18:11:00Z",
+    "acq_datetime_mdt": "2026-12-13 12:11 MDT",
+    "source": "LANDSAT_NRT",
+    "satellite": "L8",
+    "confidence": "M",
+    "daynight": "D",
+    "acq_date": "2026-12-13",
+    "acq_time": "1811",
+    "path": "039",
+    "row": "024",
+    "scan": "1621",
+    "track": "478",
+    "first_seen_file": "data/firms/raw/LANDSAT_NRT/2026-12-10_4d__fetched_20261213T213217Z.csv"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.217851,
+     52.636207
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-13T18:11:00Z",
+    "acq_datetime_mdt": "2026-12-13 12:11 MDT",
+    "source": "LANDSAT_NRT",
+    "satellite": "L8",
+    "confidence": "M",
+    "daynight": "D",
+    "acq_date": "2026-12-13",
+    "acq_time": "1811",
+    "path": "039",
+    "row": "024",
+    "scan": "1621",
+    "track": "477",
+    "first_seen_file": "data/firms/raw/LANDSAT_NRT/2026-12-10_4d__fetched_20261213T213217Z.csv"
+   }
   }
  ]
 }
