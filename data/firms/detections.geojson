@@ -4704,6 +4704,34 @@
     "track": "477",
     "first_seen_file": "data/firms/raw/LANDSAT_NRT/2026-12-10_4d__fetched_20261213T213217Z.csv"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.15343,
+     52.49191
+    ]
+   },
+   "properties": {
+    "acq_datetime_utc": "2026-12-18T09:58:00Z",
+    "acq_datetime_mdt": "2026-12-18 03:58 MDT",
+    "source": "VIIRS_NOAA20_NRT",
+    "satellite": "N20",
+    "instrument": "VIIRS",
+    "confidence": "n",
+    "frp": "2.44",
+    "daynight": "N",
+    "acq_date": "2026-12-18",
+    "acq_time": "958",
+    "bright_ti4": "321.22",
+    "bright_ti5": "268.73",
+    "scan": "0.43",
+    "track": "0.38",
+    "version": "2.0NRT",
+    "first_seen_file": "data/firms/raw/VIIRS_NOAA20_NRT/2026-12-15_4d__fetched_20261218T174256Z.csv"
+   }
   }
  ]
 }
